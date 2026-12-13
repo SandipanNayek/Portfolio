@@ -10,6 +10,7 @@ export interface Project {
   title: string;
   tagline: string;
   description: string;
+  highlights: string[];
   image: string;
   featured: boolean;
   ongoing?: boolean;
@@ -103,9 +104,14 @@ export const PROJECTS: Project[] = [
     slug: "lumina-ai-orchestrator",
     title: "Lumina — Multi-Agent AI Platform",
     tagline:
-      "Distributed stateful agent orchestration with Redis session & credit metering",
+      "Stateful multi-agent orchestration with Redis session & credit metering",
     description:
       "A full-stack multi-agent AI execution platform built with LangGraph, Node.js microservices, Redis state management, and Dockerized deployment pipelines.",
+    highlights: [
+      "Orchestrates multi-step AI agent workflows using directed LangGraph state loops and Gemini API.",
+      "Enforces atomic Redis credit locking and persistent session memory across concurrent user runs.",
+      "Streams real-time agent transitions to a React UI backed by Firebase auth and Dockerized services.",
+    ],
     image: "/projects/lumina.png",
     featured: true,
     period: "2026",
@@ -198,6 +204,11 @@ export const PROJECTS: Project[] = [
       "Next.js & TypeScript anonymous Q&A platform with AI prompt suggestions",
     description:
       "Full-stack anonymous messaging app built with Next.js App Router, TypeScript, NextAuth, MongoDB, Resend email verification, and Gemini-generated message prompts.",
+    highlights: [
+      "Lets creators share public profile links to receive verified anonymous Q&A messages in real time.",
+      "Generates AI-curated icebreaker questions via Google Gemini to reduce sender blank-page friction.",
+      "Secures accounts with NextAuth, Resend OTP email verification, and end-to-end Zod validation.",
+    ],
     image: "/projects/true-feedback.png",
     featured: true,
     period: "2026",
@@ -272,11 +283,16 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "optriva-event-driven-platform",
-    title: "Optriva — Event-Driven Microservices Platform",
+    title: "Optriva — Event-Driven Microservices",
     tagline:
-      "Asynchronous microservice orchestration powered by Apache Kafka, Redis & TypeScript",
+      "Asynchronous microservice orchestration powered by Apache Kafka & Redis",
     description:
       "An ongoing event-driven distributed backend built with TypeScript, Node.js, Apache Kafka, and Redis—decoupling high-throughput service workflows through partitioned topic streaming, consumer groups, and idempotent event processing.",
+    highlights: [
+      "Decouples microservice communication through partitioned Apache Kafka topics and consumer groups.",
+      "Prevents duplicate event side effects using Redis TTL deduplication and idempotent consumers.",
+      "Isolates poison payloads with dedicated retry topics and Dead-Letter Queue (DLQ) routing.",
+    ],
     image: "/projects/optriva.png",
     featured: true,
     ongoing: true,
@@ -364,9 +380,14 @@ export const PROJECTS: Project[] = [
     slug: "quickshop-ecommerce",
     title: "QuickShop — AI Commerce Engine",
     tagline:
-      "Full-stack e-commerce platform with idempotent Razorpay webhooks & AI assistant",
+      "Full-stack e-commerce platform with Razorpay webhooks & AI assistant",
     description:
       "End-to-end commerce system featuring 20+ REST endpoints, OAuth/Firebase authentication, automated PDF/email invoicing, an admin analytics suite, and a Gemini-powered product advisor.",
+    highlights: [
+      "Powers full storefront, cart, order lifecycle, and admin analytics across 20+ modular REST APIs.",
+      "Verifies Razorpay HMAC-SHA256 payment webhooks server-side before capturing orders and emailing receipts.",
+      "Recommends in-stock catalog items using a budget- and context-aware Gemini shopping assistant.",
+    ],
     image: "/projects/quickshop.png",
     featured: true,
     period: "2026",
@@ -455,9 +476,14 @@ export const PROJECTS: Project[] = [
     slug: "ai-banking-ledger",
     title: "Idempotent Banking Ledger Backend",
     tagline:
-      "Double-entry financial ledger with AI anomaly detection & token blacklisting",
+      "Double-entry financial ledger with AI fraud screening & JWT blacklisting",
     description:
       "Security-first banking backend engineered with MVC architecture, idempotent money transfers, JWT token blacklisting, RBAC, and real-time Gemini fraud scoring.",
+    highlights: [
+      "Prevents double-debits during network retries using unique Idempotency-Key deduplication and ACID transactions.",
+      "Revokes compromised sessions immediately via server-side JWT blacklisting and Role-Based Access Control.",
+      "Screens anomalous transfer velocity and amounts in real time using Gemini fraud risk scoring.",
+    ],
     image: "/projects/banking-ledger.png",
     featured: true,
     period: "2025",

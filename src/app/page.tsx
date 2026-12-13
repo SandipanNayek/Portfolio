@@ -35,7 +35,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="space-y-6">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
               {PROJECTS.map((project, index) => (
                 <ProjectCard
                   key={project.slug}
