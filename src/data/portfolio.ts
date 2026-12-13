@@ -116,7 +116,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     period: "2026",
     liveUrl: "https://lumina-8918.vercel.app/",
-    repoUrl: "https://github.com/SandipanNayek",
+    repoUrl: "https://github.com/SandipanNayek/Lumina",
     tech: [
       "React.js",
       "Node.js",
@@ -213,7 +213,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     period: "2026",
     liveUrl: "https://true-feedback-fullstack-unnz.vercel.app/",
-    repoUrl: "https://github.com/SandipanNayek",
+    repoUrl: "https://github.com/SandipanNayek/True_feedback-_fullstack",
     tech: [
       "Next.js",
       "TypeScript",
@@ -297,7 +297,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     ongoing: true,
     period: "2026 — Ongoing",
-    repoUrl: "https://github.com/SandipanNayek",
+    repoUrl: "https://github.com/SandipanNayek/Optriva",
     tech: [
       "TypeScript",
       "Node.js",
@@ -392,7 +392,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     period: "2026",
     liveUrl: "https://quick-shop-website.vercel.app/",
-    repoUrl: "https://github.com/SandipanNayek",
+    repoUrl: "https://github.com/SandipanNayek/QuickShop_Website",
     tech: [
       "React.js",
       "Node.js",
@@ -487,7 +487,7 @@ export const PROJECTS: Project[] = [
     image: "/projects/banking-ledger.png",
     featured: true,
     period: "2025",
-    repoUrl: "https://github.com/SandipanNayek",
+    repoUrl: "https://github.com/SandipanNayek/Bank-Transiction-System",
     tech: [
       "Node.js",
       "Express.js",
