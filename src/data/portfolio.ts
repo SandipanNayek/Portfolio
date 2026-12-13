@@ -75,7 +75,7 @@ export const PERSONAL_INFO = {
     "https://drive.google.com/file/d/1uLAPMmceul9Oj9uAut_1vsv9yynpx9aB/view?usp=sharing",
   socials: {
     github: "https://github.com/SandipanNayek",
-    linkedin: "https://www.linkedin.com/in/sandipan-nayek",
+    linkedin: "https://www.linkedin.com/in/sandipan-nayek-519b59321/",
     codeforces: "https://codeforces.com/profile/Smasher187",
     leetcode: "https://leetcode.com/u/sandipan_nayek-08",
     codechef: "https://www.codechef.com/users/smasher_187",
