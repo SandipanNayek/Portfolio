@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Command, FileText, Menu, Terminal, X } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/portfolio";
@@ -12,12 +13,14 @@ const NAV_LINKS = [
   { label: "Projects", href: "/#projects" },
   { label: "Skills", href: "/#skills" },
   { label: "Achievements", href: "/#achievements" },
+  { label: "Certifications", href: "/#certifications" },
   { label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
   const [commandOpen, setCommandOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [navAvatarFailed, setNavAvatarFailed] = useState(false);
 
   return (
     <>
@@ -27,9 +30,23 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2.5 font-mono text-sm font-semibold tracking-tight text-ink-primary transition-opacity hover:opacity-90"
           >
-            <span className="flex h-7 w-7 items-center justify-center rounded-md border border-accent-border bg-accent-soft text-accent">
-              <Terminal className="h-3.5 w-3.5" />
-            </span>
+            {navAvatarFailed ? (
+              <span className="flex h-7 w-7 items-center justify-center rounded-md border border-accent-border bg-accent-soft text-accent">
+                <Terminal className="h-3.5 w-3.5" />
+              </span>
+            ) : (
+              <span className="relative h-7 w-7 overflow-hidden rounded-full border border-edge-strong bg-surface">
+                <Image
+                  src={PERSONAL_INFO.avatarUrl}
+                  alt={PERSONAL_INFO.name}
+                  fill
+                  unoptimized
+                  sizes="28px"
+                  onError={() => setNavAvatarFailed(true)}
+                  className="object-cover object-top"
+                />
+              </span>
+            )}
             <span>sandipan.dev</span>
           </Link>
 

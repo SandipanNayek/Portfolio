@@ -69,6 +69,7 @@ export const PERSONAL_INFO = {
   location: "West Bengal, India",
   email: "sandipannayek568@gmail.com",
   availability: "Open to Full Stack & AI Engineering Roles",
+  avatarUrl: "/profile.png",
   resumeUrl:
     "https://drive.google.com/file/d/1uLAPMmceul9Oj9uAut_1vsv9yynpx9aB/view?usp=sharing",
   socials: {
